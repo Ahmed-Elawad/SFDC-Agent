@@ -1,0 +1,26 @@
+{
+  "name": "mono_package",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build:core": "npm -w @nqts/core.server run build",
+    "build:Package_name:server": "npm -w Package_name.client run build",
+    "build:Package_name:client": "npm -w Package_name.client run build",
+    "start:Package_name:client": "npm -w Package_name.client run dev",
+    "start:Package_name:server": "npm -w Package_name.server run start"
+  },
+  "workspaces": [
+    "src/packages/*",
+    "src/packages/Package_name/*"
+  ],
+  "dependencies": {},
+  "devDependencies": {
+    "jest": "^30.3.0",
+    "typescript": "^6.0.2",
+    "@typescript/native-preview": "^7.0.0-dev.20260407.1"
+  }
+}

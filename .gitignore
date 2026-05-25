@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build output
+built/
+dist/
+
+# Source maps
+*.map
+
+# Environment files
+.env
+*.env
+!*.env.example
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+
+# Wrangler
+.wrangler/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# TypeScript incremental
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Lock files (keep package-lock.json, ignore others)
+yarn.lock
+pnpm-lock.yaml
